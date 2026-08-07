@@ -4,13 +4,12 @@ public class PasswordUtils {
 
 	
 	public static void encrypt() {
-		
-		
+		System.out.println("encoding password");
 	}
 	
 	public static void decrypt() {
 		
-		// changes for bug-104
-		System.out.println("fixed bug-104");
+		
+		System.out.println("decoding the password");
 	}
 }
