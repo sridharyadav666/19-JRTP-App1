@@ -10,6 +10,7 @@ public class PasswordUtils {
 	
 	public static void decrypt() {
 		
-		
+		// changes for bug-104
+		System.out.println("fixed bug-104");
 	}
 }
