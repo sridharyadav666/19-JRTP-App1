@@ -6,6 +6,11 @@ package in.ashokit;
  */
 public class App 
 {
+
+	public static void newMethod(){
+
+		int 1 =0;
+	}
     public static void main( String[] args )
     {
         System.out.println( "Hello World!" );
