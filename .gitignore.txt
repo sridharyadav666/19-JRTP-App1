@@ -1,7 +1,12 @@
-.settings
-.project
+# Ignore target build directory
+target/
+target/*
+
+# Ignore compiled class files
+*.class
+
+# Eclipse/STS metadata
 .classpath
-target/**
-test-output/
-node_modules/**
-.orig
+.project
+.settings/
+.factorypath
