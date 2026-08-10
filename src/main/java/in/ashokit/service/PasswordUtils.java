@@ -4,12 +4,12 @@ public class PasswordUtils {
 
 	
 	public static void encrypt() {
-		System.out.println("encoding password");
+		System.out.println("gitignoreTesting");
 	}
 	
 	public static void decrypt() {
 		
 		
-		System.out.println("decoding the password");
+		System.out.println("GitignoreTesting");
 	}
 }
